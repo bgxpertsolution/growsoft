@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Digital Marketing Services – SEO, Social Media, Branding | Growsoft</title>
+
+  <!-- Canonical + Theme -->
+  <link rel="canonical" href="https://www.thegrowsoft.com/digital-marketing"/>
+  <meta name="theme-color" content="#4f46e5"/>
+  <link rel="icon" href="/favicon.ico"/>
+
+  <!-- SEO -->
+  <meta name="description" content="Growsoft offers data-driven digital marketing services including SEO, social media, branding, and paid campaigns to grow your business online."/>
+  <meta name="author" content="Growsoft"/>
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Digital Marketing Services – SEO, Social Media, Branding"/>
+  <meta property="og:description" content="Boost your brand with SEO, social media management, digital campaigns, and strategic branding. Contact Growsoft today."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://www.thegrowsoft.com/digital-marketing"/>
+  <meta property="og:image" content="https://www.thegrowsoft.com/og-digital-marketing.jpg"/>
+  <meta property="og:site_name" content="Growsoft"/>
+  <meta property="og:locale" content="en_US"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+
+  <!-- Preconnects -->
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+
+  <!-- Tailwind + Icons -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+
+  <style>
+    :root{ --brand: rgb(79 70 229 / 1); }
+    .btn-primary{ background:var(--brand); color:#fff; }
+    .btn-primary:hover{ filter:brightness(.95); transform:translateY(-2px); }
+    .btn-outline{ border:2px solid var(--brand); color:var(--brand); background:transparent; }
+    .btn-outline:hover{ background:rgba(79,70,229,.06); }
+
+    @media (prefers-reduced-motion:no-preference){
+      .fade-up{ transform:translateY(12px); opacity:0; animation:fadeUp .6s forwards; }
+      .delay-1{ animation-delay:.12s; } .delay-2{ animation-delay:.24s; } .delay-3{ animation-delay:.36s; }
+      @keyframes fadeUp{ to{ transform:none; opacity:1; } }
+    }
+
+    .submenu{ opacity:0; transform:translateY(8px); pointer-events:none; }
+    .submenu.open{ opacity:1; transform:translateY(0); pointer-events:auto; }
+
+    a:focus,button:focus,input:focus,select:focus,textarea:focus{
+      outline:3px solid rgba(99,102,241,.14); outline-offset:3px;
+    }
+    html{ scroll-behavior:smooth; }
+
+    /* Pricing / Service Card */
+    .plan{ border:1px solid #e5e7eb; border-radius:1rem; padding:1.25rem; background:#fff; }
+    .plan.featured{ border-color:var(--brand); box-shadow:0 10px 30px rgba(79,70,229,.12); position:relative; }
+    .badge{ position:absolute; top:-12px; right:14px; background:var(--brand); color:#fff; padding:.25rem .5rem; border-radius:.5rem; font-size:.75rem; }
+  </style>
+</head>
+<body class="antialiased text-gray-800 bg-white">
+  <!-- Skip -->
+  <a href="#content" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-white text-sm px-3 py-2 rounded shadow">Skip to content</a>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b">
+    <div class="max-w-7xl mx-auto px-6">
+      <nav class="flex items-center justify-between py-4" aria-label="Main navigation">
+        <a href="/" class="text-2xl font-extrabold" aria-label="Growsoft home" style="background:linear-gradient(90deg,#7c3aed,#06b6d4); -webkit-background-clip:text; color:transparent;">Growsoft</a>
+
+        <div class="hidden md:flex items-center gap-6 text-gray-700 font-medium">
+          <a href="/" class="hover:text-[var(--brand)]">Home</a>
+
+          <div class="relative menu-group">
+            <button type="button" class="flex items-center gap-2 hover:text-[var(--brand)]"
+              aria-expanded="false" aria-haspopup="true" aria-controls="services-menu">
+              Services <i class="fa-solid fa-chevron-down text-xs"></i>
+            </button>
+            <div id="services-menu" class="submenu absolute left-0 mt-3 w-72 bg-white border rounded-lg shadow-lg transition-all" role="menu" aria-label="Services">
+              <ul class="p-3 grid gap-1">
+                <li><a role="menuitem" href="/web-development" class="flex items-center gap-3 p-2 rounded hover:bg-gray-50"><i class="fa-solid fa-globe text-[var(--brand)] w-5"></i> Web Development</a></li>
+                <li><a role="menuitem" href="/app-development" class="flex items-center gap-3 p-2 rounded hover:bg-gray-50"><i class="fa-solid fa-mobile-screen text-[var(--brand)] w-5"></i> App Development</a></li>
+                <li><a role="menuitem" href="/digital-marketing" class="flex items-center gap-3 p-2 rounded hover:bg-gray-50 text-[var(--brand)] font-semibold"><i class="fa-solid fa-chart-line text-[var(--brand)] w-5"></i> Digital Marketing</a></li>
+                <li><a role="menuitem" href="/#services" class="flex items-center gap-3 p-2 rounded hover:bg-gray-50"><i class="fa-solid fa-magnifying-glass text-[var(--brand)] w-5"></i> SEO</a></li>
+                <li><a role="menuitem" href="/#services" class="flex items-center gap-3 p-2 rounded hover:bg-gray-50"><i class="fa-solid fa-pen-nib text-[var(--brand)] w-5"></i> Branding</a></li>
+                <li><a role="menuitem" href="/#services" class="flex items-center gap-3 p-2 rounded hover:bg-gray-50"><i class="fa-solid fa-robot text-[var(--brand)] w-5"></i> AI & Automation</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <a href="/about" class="hover:text-[var(--brand)]">About</a>
+          <a href="/contact" class="hover:text-[var(--brand)]">Contact</a>
+          <a href="/booking" class="hover:text-[var(--brand)]">Free Consulting</a>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <a href="/booking" class="px-4 py-2 rounded-lg font-semibold btn-primary hidden md:inline-flex items-center gap-2"><i class="fa-solid fa-calendar-check"></i> Book Now</a>
+          <button id="mobileToggle" type="button" class="md:hidden p-2 text-gray-600 rounded-md hover:bg-gray-100" aria-label="Open mobile menu" aria-controls="mobileMenu" aria-expanded="false">
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="md:hidden bg-white border-t hidden">
+      <div class="px-6 py-4 space-y-3">
+        <a href="/" class="block py-2">Home</a>
+        <a href="/digital-marketing" class="block py-2 font-semibold text-[var(--brand)]">Digital Marketing</a>
+        <a href="/about" class="block py-2">About</a>
+        <a href="/contact" class="block py-2">Contact</a>
+        <a href="/booking" class="block py-2">Free Consulting</a>
+        <div>
+          <button type="button" data-acc="services" class="w-full text-left flex items-center justify-between py-2" aria-controls="m-services" aria-expanded="false">
+            Services <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div id="m-services" data-panel="services" class="pl-4 hidden">
+            <a href="/web-development" class="block py-2">Web Development</a>
+            <a href="/app-development" class="block py-2">App Development</a>
+            <a href="/#services" class="block py-2">SEO</a>
+            <a href="/#services" class="block py-2">Branding</a>
+          </div>
+        </div>
+        <a href="mailto:contact@thegrowsoft.com" class="block py-2 font-semibold btn-primary text-center rounded-md">Email Us</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="content" class="relative overflow-hidden pt-20 pb-12">
+    <div class="absolute inset-0 -z-10">
+      <img src="https://images.unsplash.com/photo-1532619187607-0e8b31cfdc18?auto=format&fit=crop&w=1600&q=80"
+           alt="" class="w-full h-full object-cover opacity-10" width="1600" height="900" fetchpriority="high">
+    </div>
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div class="max-w-xl">
+          <p class="text-sm font-semibold tracking-wider uppercase text-[var(--brand)] fade-up">Digital Marketing</p>
+          <h1 class="mt-2 text-4xl md:text-5xl font-extrabold text-gray-900 fade-up delay-1">Grow your business online with strategic marketing</h1>
+          <p class="mt-4 text-lg text-gray-700 fade-up delay-2">SEO, social media, paid campaigns, and branding strategies designed to increase visibility, engagement, and conversions.</p>
+          <div class="mt-6 flex flex-wrap gap-3 fade-up delay-3">
+            <a href="/booking" class="btn-primary px-6 py-3 rounded-full inline-flex items-center gap-2"><i class="fa-solid fa-calendar-check"></i> Book Free Consulting</a>
+            <a href="#services" class="btn-outline px-6 py-3 rounded-full inline-flex items-center gap-2"><i class="fa-solid fa-tag"></i> View Services</a>
+          </div>
+        </div>
+        <div class="rounded-3xl overflow-hidden shadow-2xl border border-gray-100">
+          <img src="https://images.unsplash.com/photo-1508830524289-0adcbe822b40?auto=format&fit=crop&w=1200&q=80"
+               alt="Digital marketing illustration" class="w-full h-96 object-cover" width="1200" height="900" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-gray-900 text-center">Our Digital Marketing Services</h2>
+      <p class="text-gray-600 mt-2 text-center max-w-2xl mx-auto">Comprehensive strategies tailored to your business goals—boost traffic, leads, and brand presence.</p>
+
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <div class="p-6 border rounded-2xl shadow-sm fade-up">
+          <i class="fa-solid fa-magnifying-glass text-[var(--brand)] text-2xl"></i>
+          <h3 class="mt-3 font-semibold text-lg">SEO Optimization</h3>
+          <p class="mt-1 text-gray-600">Increase organic traffic with on-page, off-page, and technical SEO strategies.</p>
+        </div>
+
+        <div class="p-6 border rounded-2xl shadow-sm fade-up delay-1">
+          <i class="fa-brands fa-facebook text-[var(--brand)] text-2xl"></i>
+          <h3 class="mt-3 font-semibold text-lg">Social Media Marketing</h3>
+          <p class="mt-1 text-gray-600">Build engagement and visibility on platforms like Facebook, Instagram, LinkedIn, and Twitter.</p>
+        </div>
+
+        <div class="p-6 border rounded-2xl shadow-sm fade-up delay-2">
+          <i class="fa-solid fa-bullhorn text-[var(--brand)] text-2xl"></i>
+          <h3 class="mt-3 font-semibold text-lg">Paid Campaigns</h3>
+          <p class="mt-1 text-gray-600">Targeted Google Ads, Facebook Ads, and LinkedIn campaigns to drive leads and ROI.</p>
+        </div>
+
+        <div class="p-6 border rounded-2xl shadow-sm fade-up delay-3">
+          <i class="fa-solid fa-pen-nib text-[var(--brand)] text-2xl"></i>
+          <h3 class="mt-3 font-semibold text-lg">Branding & Design</h3>
+          <p class="mt-1 text-gray-600">Professional branding, logo, content, and visual design for a strong online identity.</p>
+        </div>
+
+        <div class="p-6 border rounded-2xl shadow-sm fade-up delay-4">
+          <i class="fa-solid fa-robot text-[var(--brand)] text-2xl"></i>
+          <h3 class="mt-3 font-semibold text-lg">Automation & AI Marketing</h3>
+          <p class="mt-1 text-gray-600">Streamline campaigns, email marketing, and chatbots with AI-driven solutions.</p>
+        </div>
+
+        <div class="p-6 border rounded-2xl shadow-sm fade-up delay-5">
+          <i class="fa-solid fa-chart-line text-[var(--brand)] text-2xl"></i>
+          <h3 class="mt-3 font-semibold text-lg">Analytics & Reporting</h3>
+          <p class="mt-1 text-gray-600">Measure performance, ROI, and growth with detailed dashboards and insights.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-16 bg-indigo-50">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold text-gray-900">Ready to boost your online presence?</h2>
+      <p class="mt-3 text-gray-700">Schedule a free 30-minute consultation and get a tailored digital marketing strategy.</p>
+      <div class="mt-6">
+        <a href="/booking" class="inline-flex items-center gap-3 px-8 py-4 btn-primary rounded-full font-semibold shadow-lg">
+          <i class="fa-solid fa-calendar-plus"></i> Book Free Consulting
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-200 py-16">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-8">
+      <div>
+        <h4 class="font-bold text-lg">Growsoft</h4>
+        <p class="mt-2 text-gray-400">Build your brand with confidence & creativity.</p>
+        <ul class="mt-4 text-sm text-gray-400 space-y-1">
+          <li><i class="fa-solid fa-location-dot mr-2 text-[var(--brand)]"></i> Ashulia & Banani, Dhaka, Bangladesh</li>
+          <li><i class="fa-solid fa-envelope mr-2 text-[var(--brand)]"></i> <a href="mailto:contact@thegrowsoft.com" class="hover:text-white">contact@thegrowsoft.com</a></li>
+          <li><i class="fa-solid fa-phone mr-2 text-[var(--brand)]"></i> +880 01603747235</li>
+        </ul>
+      </div>
+      <div>
+        <h5 class="font-semibold">Services</h5>
+        <ul class="mt-3 text-sm text-gray-400 space-y-2">
+          <li><a href="/web-development" class="hover:text-white"><i class="fa-solid fa-angle-right mr-2"></i> Web Development</a></li>
+          <li><a href="/app-development" class="hover:text-white"><i class="fa-solid fa-angle-right mr-2"></i> App Development</a></li>
+          <li><a href="/digital-marketing" class="hover:text-white"><i class="fa-solid fa-angle-right mr-2"></i> Digital Marketing</a></li>
+          <li><a href="/#services" class="hover:text-white"><i class="fa-solid fa-angle-right mr-2"></i> SEO</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 class="font-semibold">Social Media</h5>
+        <div class="mt-3 flex gap-3">
+          <a href="https://www.facebook.com" class="hover:text-[var(--brand)]"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.linkedin.com" class="hover:text-[var(--brand)]"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://www.instagram.com" class="hover:text-[var(--brand)]"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://twitter.com" class="hover:text-[var(--brand)]"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+      </div>
+      <div>
+        <h5 class="font-semibold">Quick Links</h5>
+        <ul class="mt-3 text-sm text-gray-400 space-y-2">
+          <li><a href="/about" class="hover:text-white"><i class="fa-solid fa-angle-right mr-2"></i> About Us</a></li>
+          <li><a href="/contact" class="hover:text-white"><i class="fa-solid fa-angle-right mr-2"></i> Contact</a></li>
+          <li><a href="/booking" class="hover:text-white"><i class="fa-solid fa-angle-right mr-2"></i> Free Consulting</a></li>
+          <li><a href="/privacy-policy" class="hover:text-white"><i class="fa-solid fa-angle-right mr-2"></i> Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-12 text-center text-gray-500 text-sm">
+      &copy; 2025 Growsoft. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // Mobile menu toggle
+    const mobileToggle = document.getElementById('mobileToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileToggle.addEventListener('click', ()=>{ mobileMenu.classList.toggle('hidden'); });
+
+    // Mobile accordion
+    document.querySelectorAll('[data-acc]').forEach(btn=>{
+      const panel = document.querySelector(`[data-panel="${btn.dataset.acc}"]`);
+      btn.addEventListener('click', ()=>{ panel.classList.toggle('hidden'); });
+    });
+
+    // Desktop submenu
+    document.querySelectorAll('.menu-group > button').forEach(btn=>{
+      const menu = btn.nextElementSibling;
+      btn.addEventListener('mouseover', ()=>{ menu.classList.add('open'); });
+      btn.addEventListener('mouseout', ()=>{ menu.classList.remove('open'); });
+      menu.addEventListener('mouseover', ()=>{ menu.classList.add('open'); });
+      menu.addEventListener('mouseout', ()=>{ menu.classList.remove('open'); });
+    });
+  </script>
+</body>
+</html>
